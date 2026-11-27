@@ -2710,7 +2710,7 @@ pub fn get_builtin_option(key: &str) -> String {
         "hide-help-cards" => return "Y".to_owned(),
         "hide-username-on-card" => return "Y".to_owned(),
         "hide-tray" => return "Y".to_owned(),
-        "hide-network-settings" => return "Y".to_owned(),
+        "hide-server-settings" => return "Y".to_owned(),
         "hide-remote-printer-settings" => return "Y".to_owned(),
         _ => {}
     }
