@@ -2706,6 +2706,14 @@ pub fn get_hwid() -> Bytes {
 
 #[inline]
 pub fn get_builtin_option(key: &str) -> String {
+    match key {
+        "hide-help-cards" => return "Y".to_owned(),
+        "hide-username-on-card" => return "Y".to_owned(),
+        "hide-tray" => return "Y".to_owned(),
+        "hide-network-settings" => return "Y".to_owned(),
+        "hide-remote-printer-settings" => return "Y".to_owned(),
+        _ => {}
+    }
     config::BUILTIN_SETTINGS
         .read()
         .unwrap()
